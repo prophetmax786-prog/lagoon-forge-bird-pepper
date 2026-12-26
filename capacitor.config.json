@@ -1,0 +1,12 @@
+{
+  "appId": "app.containerbrowser.app",
+  "appName": "Container Browser",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": true
+  },
+  "server": {
+    "androidScheme": "https",
+    "iosScheme": "https"
+  }
+}

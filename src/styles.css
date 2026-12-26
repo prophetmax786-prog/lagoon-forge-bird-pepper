@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --color-bg: #07090c;
+  --color-surface: #10151c;
+  --color-surface-2: #171e28;
+  --color-surface-3: #222b38;
+  --color-fg: #e7eef6;
+  --color-muted: #8b98a8;
+  --color-faint: #5d6b7c;
+  --color-line: #2a3544;
+  --color-primary: #3ee0b0;
+  --color-primary-fg: #04241b;
+  --color-danger: #f07178;
+
+  --radius: 0.875rem;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+  }
+
+  html,
+  body {
+    height: 100%;
+  }
+
+  body {
+    margin: 0;
+    background: var(--color-bg);
+    color: var(--color-fg);
+    font-family: var(--font-sans);
+    overflow: hidden;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  ::selection {
+    background: color-mix(in srgb, var(--color-primary) 32%, transparent);
+    color: var(--color-fg);
+  }
+
+  input,
+  textarea {
+    font-family: inherit;
+  }
+}
+
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@keyframes loadbar {
+  0% {
+    transform: translateX(-120%);
+  }
+  100% {
+    transform: translateX(320%);
+  }
+}
+
+.loadbar {
+  animation: loadbar 0.9s ease-in-out infinite;
+}
+
+.nav-safe {
+  padding-bottom: calc(0.4rem + env(safe-area-inset-bottom));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loadbar {
+    animation: none;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
+}

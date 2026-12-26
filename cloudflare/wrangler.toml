@@ -1,0 +1,7 @@
+name = "container-browser-relay"
+main = "src/index.ts"
+compatibility_date = "2026-01-01"
+
+[vars]
+# Optional shared token. Leave empty to keep the relay open.
+RELAY_TOKEN = ""

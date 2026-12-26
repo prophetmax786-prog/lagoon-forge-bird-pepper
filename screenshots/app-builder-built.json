@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Container Browser",
+      "hasCanvas": false,
+      "bodyTextLen": 608,
+      "bodyTextHash": "83c242f5b6c7f102daeeb3faf2f7c83a041e6a5b5f611cf3601e83cddf88c06f",
+      "bodyTextPrefix": "Container Browser One login per tab New container P Personal Per",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Container Browser",
+      "hasCanvas": false,
+      "bodyTextLen": 549,
+      "bodyTextHash": "a175a58c671b4ce8eccf577ed180ce84998f49e07d7ae356978aa7d0a90b9abf",
+      "bodyTextPrefix": "P Personal VPN off Container Personal Cookies, site storage, and",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
